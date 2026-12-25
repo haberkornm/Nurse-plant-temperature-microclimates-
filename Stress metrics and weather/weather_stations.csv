@@ -1,0 +1,9 @@
+location,used_for,station,station_id,station_elevation_m,approx_distance_km,days_with_data,days_needed
+wickenburg,air temperature,STANTON ARIZONA,USR0000ASTA,1097.3,22,32,32
+wickenburg,rain,WICKENBURG 2.6 WSW,US1AZMR0437,718.7,4,32,32
+White Tank Mountains,air temperature,BUCKEYE 5N,USC00021027,351.1,15,85,85
+White Tank Mountains,rain,WADDELL 0.2 W,US1AZMR0448,382.2,4,85,85
+black canyon,air temperature,SUNSET POINT ARIZONA,USR0000ASUN,902.2,14,83,83
+black canyon,rain,ANTHEM 0.9 NE,US1AZMR0479,595.3,23,78,83
+Cottonwood Creek,air temperature,PHOENIX DEER VALLEY MUNI AP,USW00003184,453.2,32,36,36
+Cottonwood Creek,rain,ANTHEM 0.9 NE,US1AZMR0479,595.3,19,36,36
