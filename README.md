@@ -4,7 +4,18 @@ Microclimate ground temperature data were collected beneath the canopies of *Amb
 
 <img src="docs/diff_from_open_combined.png" alt="Nurse plant microclimate temperature difference from open habitat temperature." width="900">
 
-Across all four plant species, canopy microclimates consistently exhibited lower daily maximum temperatures, higher daily minimum temperatures, and reduced daily temperature ranges compared to open habitats. In the average hourly pattern, ground beneath nurse plants was up to 11.6 °C cooler than open ground in summer and 9.9 °C cooler in winter during the day, and up to 3.7 °C warmer in summer and 1.8 °C warmer in winter during the night and early morning. Averaged across all days, daily maximum temperatures were 7.2 to 9.1 °C lower, daily minimum temperatures 0.7 to 1.6 °C higher, and daily temperature ranges 7.9 to 10.3 °C smaller than in open habitats, depending on the species. Daily maximum, minimum, and range were found for each logger and then averaged across loggers, using only days with complete hourly readings. All observed temperature differences between canopy microclimates and open habitats were statistically significant (1,000 permutations, p < 0.005).
+Across all four plant species, canopy microclimates consistently exhibited lower daily maximum temperatures, higher daily minimum temperatures, and reduced daily temperature ranges compared to open habitats. In the average hourly pattern, ground beneath nurse plants was up to 11.6 °C cooler than open ground in summer and 9.9 °C cooler in winter during the day, and up to 3.7 °C warmer in summer and 1.8 °C warmer in winter during the night and early morning.
+
+**Statistical results.** Each logger counts as one sample, because days from the same logger are not independent, and only days with complete hourly readings are used. Compared with open ground, and averaged over the four locations, ground beneath nurse plants had daily maximum temperatures 7.8 °C lower (95% interval 6.8 to 8.8, p < 0.001), daily minimum temperatures 1.1 °C higher (0.4 to 1.8, p = 0.014), and daily temperature ranges 8.9 °C smaller (7.4 to 10.5, p < 0.001).
+
+| Species | Daily maximum (°C) | Daily minimum (°C) | Daily range (°C) |
+| :--- | :--- | :--- | :--- |
+| *A. deltoidea* | **-8.4** (-9.3 to -7.4) | **+1.4** (0.8 to 2.1) | **-9.8** (-11.3 to -8.3) |
+| *L. tridentata* | **-7.8** (-9.7 to -6.0) | +1.0 (-0.03 to 2.0) | **-8.8** (-11.5 to -6.1) |
+| *P. microphylla* | **-7.4** (-9.2 to -5.7) | +0.9 (0.04 to 1.9) | **-8.4** (-10.7 to -6.1) |
+| *O. tesota* (descriptive only) | -9.1 (-12.7 to -5.5) | +1.2 (-1.5 to 4.0) | -10.3 (-16.5 to -4.2) |
+
+Values are differences from open ground with 95% intervals. Bold differences are statistically significant (p < 0.05) after adjusting for testing many metrics, so an interval can miss zero and still not be significant. *O. tesota* was logged at one location with only 3 loggers, too few to test on its own. No difference between species was statistically significant, although with this few loggers a real difference of 2 to 3 °C in daily maximums could be missed. Each location was logged in one season, so location and season effects cannot be separated. Methods and all results are in [Statistical tests](Stress%20metrics%20and%20weather/Statistical%20tests).
  
 <img src="docs/diff_from_mean_combined.png" alt="Nurse plant microclimate temperature difference from mean daily temperature." width="900">
 
@@ -14,18 +25,18 @@ These results demonstrate that nurse plants provide substantial protection from 
 
 <div align="center">
   <img src="docs/range_diff_from_open.png" width="400"><br>
-  <em>Nurse plant microclimate daily temperature range difference from open habitat.</em>
+  <em>Nurse plant microclimate daily temperature range difference from open habitat, with 95% intervals.</em>
 </div>
 <br>
 
 <div align="center">
   <img src="docs/maximum_diff_from_open.png" width="400"><br>
-  <em>Nurse plant microclimate daily maximum temperature difference from open habitat.</em>
+  <em>Nurse plant microclimate daily maximum temperature difference from open habitat, with 95% intervals.</em>
 </div>
 <br>
 
 <div align="center">
   <img src="docs/minimum_diff_from_open.png" width="400"><br>
-  <em>Nurse plant microclimate daily minimum temperature difference from open habitat.</em>
+  <em>Nurse plant microclimate daily minimum temperature difference from open habitat, with 95% intervals.</em>
 </div>
 
