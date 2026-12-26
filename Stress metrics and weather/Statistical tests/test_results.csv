@@ -1,34 +1,37 @@
 comparison,metric,metric_name,difference,low_95,high_95,p_permutation,p_welch,p,lowest_possible_p,sites,sites_same_direction,loggers,p_sites_as_samples,p_holm,result
-Under plants - open,tmax_c,Daily high (°C),-7.81128,-8.79223,-6.83032,1e-05,0.0,1e-05,1e-05,4,4,36 vs 12,0.00369,9e-05,supported
-Under plants - open,tmin_c,Daily low (°C),1.11995,0.4116,1.82829,0.00034,0.0046,0.0046,1e-05,4,4,36 vs 12,0.03075,0.01379,supported
-Under plants - open,range_c,Daily range (°C),-8.93122,-10.47706,-7.38539,1e-05,0.0,1e-05,1e-05,4,4,36 vs 12,0.00543,9e-05,supported
-Under plants - open,tmean_c,Daily mean (°C),-2.24093,-2.59143,-1.89042,1e-05,0.0,1e-05,1e-05,4,4,36 vs 12,0.00216,9e-05,supported
-Under plants - open,day_mean_c,Daytime mean (°C),-7.04447,-7.79953,-6.28942,1e-05,0.0,1e-05,1e-05,4,4,36 vs 12,0.00437,9e-05,supported
+Under plants - open,tmax_c,Daily high (°C),-7.81128,-8.79223,-6.83032,1e-05,0.0,1e-05,1e-05,4,4,36 vs 12,0.00369,0.0001,supported
+Under plants - open,tmin_c,Daily low (°C),1.11995,0.4116,1.82829,0.00034,0.0046,0.0046,1e-05,4,4,36 vs 12,0.03075,0.01838,supported
+Under plants - open,range_c,Daily range (°C),-8.93122,-10.47706,-7.38539,1e-05,0.0,1e-05,1e-05,4,4,36 vs 12,0.00543,0.0001,supported
+Under plants - open,tmean_c,Daily mean (°C),-2.24093,-2.59143,-1.89042,1e-05,0.0,1e-05,1e-05,4,4,36 vs 12,0.00216,0.0001,supported
+Under plants - open,day_mean_c,Daytime mean (°C),-7.04447,-7.79953,-6.28942,1e-05,0.0,1e-05,1e-05,4,4,36 vs 12,0.00437,0.0001,supported
 Under plants - open,night_mean_c,Night mean (°C),0.38773,-0.11299,0.88845,0.10471,0.11916,0.11916,1e-05,4,3,36 vs 12,0.22489,0.11916,not supported
-Under plants - open,hours_at_or_above_40c,"Hours at 40 °C or above, per day",-1.93883,-2.35905,-1.5186,8e-05,0.0,8e-05,1e-05,3,3,28 vs 10,0.21634,0.00032,supported
-Under plants - open,degree_hours_above_40c,"Degree-hours above 40 °C, per day",-27.16202,-32.49779,-21.82625,1e-05,0.0,1e-05,1e-05,3,3,28 vs 10,0.18541,9e-05,supported
+Under plants - open,hours_at_or_above_40c,"Hours at 40 °C or above, per day",-1.93883,-2.35905,-1.5186,8e-05,0.0,8e-05,1e-05,3,3,28 vs 10,0.21634,0.0004,supported
+Under plants - open,degree_hours_above_40c,"Degree-hours above 40 °C, per day",-27.16202,-32.49779,-21.82625,1e-05,0.0,1e-05,1e-05,3,3,28 vs 10,0.18541,0.0001,supported
 Under plants - open,hours_at_or_above_56c,"Hours at 56 °C or above, per day",-0.25959,-0.51628,-0.00289,0.00037,0.04842,0.04842,4e-05,2,2,16 vs 6,,0.09685,not supported
 Under plants - open,hours_at_or_below_0c,"Hours at 0 °C or below, per day",-0.16071,-0.26612,-0.05531,0.0011,0.01582,0.01582,0.00055,1,1,12 vs 4,,,one night only
-A. deltoidea - open,tmax_c,Daily high (°C),-8.38119,-9.32936,-7.43303,1e-05,0.0,1e-05,1e-05,4,4,13 vs 12,0.00933,0.00026,supported
-A. deltoidea - open,tmin_c,Daily low (°C),1.4422,0.75286,2.13155,0.00017,0.00081,0.00081,1e-05,4,4,13 vs 12,0.02798,0.00969,supported
-A. deltoidea - open,range_c,Daily range (°C),-9.8234,-11.31835,-8.32844,1e-05,0.0,1e-05,1e-05,4,4,13 vs 12,0.00981,0.00026,supported
-A. deltoidea - open,tmean_c,Daily mean (°C),-2.09117,-2.48235,-1.69998,1e-05,0.0,1e-05,1e-05,4,4,13 vs 12,0.00276,0.00026,supported
-A. deltoidea - open,day_mean_c,Daytime mean (°C),-7.16005,-8.05138,-6.26873,1e-05,0.0,1e-05,1e-05,4,4,13 vs 12,0.00919,0.00026,supported
-A. deltoidea - open,night_mean_c,Night mean (°C),0.75883,0.27426,1.2434,0.00107,0.00538,0.00538,1e-05,4,4,13 vs 12,0.03333,0.043,supported
-A. deltoidea - open,hours_at_or_above_40c,"Hours at 40 °C or above, per day",-1.50962,-1.96933,-1.0499,7e-05,4e-05,7e-05,7e-05,3,3,10 vs 10,0.25086,0.00129,supported
-A. deltoidea - open,degree_hours_above_40c,"Degree-hours above 40 °C, per day",-23.21805,-28.23487,-18.20124,7e-05,0.0,7e-05,7e-05,3,3,10 vs 10,0.18248,0.00129,supported
+Under plants - open,days_reaching_56c_pct,Share of days reaching 56 °C (%),-11.61403,-19.79232,-3.43573,0.00037,0.01673,0.01673,4e-05,2,2,16 vs 6,,0.05019,not supported
+A. deltoidea - open,tmax_c,Daily high (°C),-8.38119,-9.32936,-7.43303,1e-05,0.0,1e-05,1e-05,4,4,13 vs 12,0.00933,0.00028,supported
+A. deltoidea - open,tmin_c,Daily low (°C),1.4422,0.75286,2.13155,0.00017,0.00081,0.00081,1e-05,4,4,13 vs 12,0.02798,0.0113,supported
+A. deltoidea - open,range_c,Daily range (°C),-9.8234,-11.31835,-8.32844,1e-05,0.0,1e-05,1e-05,4,4,13 vs 12,0.00981,0.00028,supported
+A. deltoidea - open,tmean_c,Daily mean (°C),-2.09117,-2.48235,-1.69998,1e-05,0.0,1e-05,1e-05,4,4,13 vs 12,0.00276,0.00028,supported
+A. deltoidea - open,day_mean_c,Daytime mean (°C),-7.16005,-8.05138,-6.26873,1e-05,0.0,1e-05,1e-05,4,4,13 vs 12,0.00919,0.00028,supported
+A. deltoidea - open,night_mean_c,Night mean (°C),0.75883,0.27426,1.2434,0.00107,0.00538,0.00538,1e-05,4,4,13 vs 12,0.03333,0.05375,not supported
+A. deltoidea - open,hours_at_or_above_40c,"Hours at 40 °C or above, per day",-1.50962,-1.96933,-1.0499,7e-05,4e-05,7e-05,7e-05,3,3,10 vs 10,0.25086,0.00143,supported
+A. deltoidea - open,degree_hours_above_40c,"Degree-hours above 40 °C, per day",-23.21805,-28.23487,-18.20124,7e-05,0.0,7e-05,7e-05,3,3,10 vs 10,0.18248,0.00143,supported
 A. deltoidea - open,hours_at_or_above_56c,"Hours at 56 °C or above, per day",-0.26155,-0.51837,-0.00472,0.015,0.04746,0.04746,0.005,2,2,6 vs 6,,0.26129,not supported
 A. deltoidea - open,hours_at_or_below_0c,"Hours at 0 °C or below, per day",-0.16964,-0.27722,-0.06207,0.02857,0.01524,0.02857,0.02857,1,1,4 vs 4,,,one night only
-L. tridentata - open,tmax_c,Daily high (°C),-7.84023,-9.70213,-5.97833,0.00014,0.0,0.00014,0.00014,3,3,9 vs 9,0.00451,0.00229,supported
+A. deltoidea - open,days_reaching_56c_pct,Share of days reaching 56 °C (%),-11.51123,-19.6624,-3.36006,0.015,0.01677,0.01677,0.005,2,2,6 vs 6,,0.13416,not supported
+L. tridentata - open,tmax_c,Daily high (°C),-7.84023,-9.70213,-5.97833,0.00014,0.0,0.00014,0.00014,3,3,9 vs 9,0.00451,0.00257,supported
 L. tridentata - open,tmin_c,Daily low (°C),0.98226,-0.03492,1.99943,0.06743,0.0571,0.06743,0.00014,3,3,9 vs 9,0.01043,0.26129,not supported
-L. tridentata - open,range_c,Daily range (°C),-8.82248,-11.50614,-6.13882,0.00014,2e-05,0.00014,0.00014,3,3,9 vs 9,0.00484,0.00229,supported
-L. tridentata - open,tmean_c,Daily mean (°C),-2.05444,-2.56706,-1.54181,0.00014,0.0,0.00014,0.00014,3,3,9 vs 9,0.00777,0.00229,supported
-L. tridentata - open,day_mean_c,Daytime mean (°C),-6.44582,-7.46266,-5.42898,0.00014,0.0,0.00014,0.00014,3,3,9 vs 9,0.01008,0.00229,supported
+L. tridentata - open,range_c,Daily range (°C),-8.82248,-11.50614,-6.13882,0.00014,2e-05,0.00014,0.00014,3,3,9 vs 9,0.00484,0.00257,supported
+L. tridentata - open,tmean_c,Daily mean (°C),-2.05444,-2.56706,-1.54181,0.00014,0.0,0.00014,0.00014,3,3,9 vs 9,0.00777,0.00257,supported
+L. tridentata - open,day_mean_c,Daytime mean (°C),-6.44582,-7.46266,-5.42898,0.00014,0.0,0.00014,0.00014,3,3,9 vs 9,0.01008,0.00257,supported
 L. tridentata - open,night_mean_c,Night mean (°C),0.35849,-0.37784,1.09482,0.33243,0.30964,0.33243,0.00014,3,3,9 vs 9,0.10732,0.66486,not supported
-L. tridentata - open,hours_at_or_above_40c,"Hours at 40 °C or above, per day",-1.73273,-2.24897,-1.21648,0.00143,0.00021,0.00143,0.00143,2,2,6 vs 7,,0.01429,supported
-L. tridentata - open,degree_hours_above_40c,"Degree-hours above 40 °C, per day",-16.0057,-21.50713,-10.50426,0.00143,0.00015,0.00143,0.00143,2,2,6 vs 7,,0.01429,supported
+L. tridentata - open,hours_at_or_above_40c,"Hours at 40 °C or above, per day",-1.73273,-2.24897,-1.21648,0.00143,0.00021,0.00143,0.00143,2,2,6 vs 7,,0.01714,supported
+L. tridentata - open,degree_hours_above_40c,"Degree-hours above 40 °C, per day",-16.0057,-21.50713,-10.50426,0.00143,0.00015,0.00143,0.00143,2,2,6 vs 7,,0.01714,supported
 L. tridentata - open,hours_at_or_above_56c,"Hours at 56 °C or above, per day",-0.15053,-0.53499,0.23394,0.4,0.28347,0.4,0.1,1,1,2 vs 3,,,cannot be tested
 L. tridentata - open,hours_at_or_below_0c,"Hours at 0 °C or below, per day",-0.14286,-0.24404,-0.04167,0.05714,0.01618,0.05714,0.02857,1,1,4 vs 4,,,one night only
+L. tridentata - open,days_reaching_56c_pct,Share of days reaching 56 °C (%),-6.29864,-21.57188,8.97461,0.4,0.26376,0.4,0.1,1,1,2 vs 3,,,cannot be tested
 O. tesota - open,tmax_c,Daily high (°C),-9.11089,-12.73567,-5.4861,0.1,0.00621,0.1,0.1,1,1,3 vs 3,,,cannot be tested
 O. tesota - open,tmin_c,Daily low (°C),1.23652,-1.54919,4.02224,0.3,0.25772,0.3,0.1,1,1,3 vs 3,,,cannot be tested
 O. tesota - open,range_c,Daily range (°C),-10.34741,-16.50158,-4.19324,0.1,0.01615,0.1,0.1,1,1,3 vs 3,,,cannot be tested
@@ -38,26 +41,29 @@ O. tesota - open,night_mean_c,Night mean (°C),0.2511,-1.84465,2.34685,0.8,0.729
 O. tesota - open,hours_at_or_above_40c,"Hours at 40 °C or above, per day",-4.67143,-5.4466,-3.89625,0.1,8e-05,0.1,0.1,1,1,3 vs 3,,,cannot be tested
 O. tesota - open,degree_hours_above_40c,"Degree-hours above 40 °C, per day",-41.32891,-55.79573,-26.86209,0.1,0.00582,0.1,0.1,1,1,3 vs 3,,,cannot be tested
 O. tesota - open,hours_at_or_above_56c,"Hours at 56 °C or above, per day",-0.19831,-0.63981,0.2432,0.3,0.19308,0.3,0.1,1,1,3 vs 3,,,cannot be tested
-P. microphylla - open,tmax_c,Daily high (°C),-7.44309,-9.16827,-5.7179,1e-05,0.0,1e-05,1e-05,4,4,11 vs 12,0.00425,0.00026,supported
+O. tesota - open,days_reaching_56c_pct,Share of days reaching 56 °C (%),-8.19088,-25.72377,9.34201,0.3,0.18222,0.3,0.1,1,1,3 vs 3,,,cannot be tested
+P. microphylla - open,tmax_c,Daily high (°C),-7.44309,-9.16827,-5.7179,1e-05,0.0,1e-05,1e-05,4,4,11 vs 12,0.00425,0.00029,supported
 P. microphylla - open,tmin_c,Daily low (°C),0.94962,0.04485,1.85438,0.04355,0.04091,0.04355,1e-05,4,4,11 vs 12,0.1858,0.26129,not supported
-P. microphylla - open,range_c,Daily range (°C),-8.39271,-10.69758,-6.08784,1e-05,0.0,1e-05,1e-05,4,4,11 vs 12,0.00891,0.00026,supported
-P. microphylla - open,tmean_c,Daily mean (°C),-2.62663,-3.37976,-1.8735,1e-05,4e-05,4e-05,1e-05,4,4,11 vs 12,0.02315,0.00071,supported
-P. microphylla - open,day_mean_c,Daytime mean (°C),-7.74102,-9.03331,-6.44874,1e-05,0.0,1e-05,1e-05,4,4,11 vs 12,0.01141,0.00026,supported
+P. microphylla - open,range_c,Daily range (°C),-8.39271,-10.69758,-6.08784,1e-05,0.0,1e-05,1e-05,4,4,11 vs 12,0.00891,0.00029,supported
+P. microphylla - open,tmean_c,Daily mean (°C),-2.62663,-3.37976,-1.8735,1e-05,4e-05,4e-05,1e-05,4,4,11 vs 12,0.02315,0.00078,supported
+P. microphylla - open,day_mean_c,Daytime mean (°C),-7.74102,-9.03331,-6.44874,1e-05,0.0,1e-05,1e-05,4,4,11 vs 12,0.01141,0.00029,supported
 P. microphylla - open,night_mean_c,Night mean (°C),0.10403,-0.57686,0.78493,0.76058,0.74798,0.76058,1e-05,4,1,11 vs 12,0.84786,0.76058,not supported
-P. microphylla - open,hours_at_or_above_40c,"Hours at 40 °C or above, per day",-2.42682,-3.63758,-1.21605,0.00757,0.00251,0.00757,7e-05,3,3,9 vs 10,0.20376,0.053,not supported
-P. microphylla - open,degree_hours_above_40c,"Degree-hours above 40 °C, per day",-30.57315,-43.85521,-17.29109,7e-05,0.00087,0.00087,7e-05,3,3,9 vs 10,0.1903,0.00969,supported
+P. microphylla - open,hours_at_or_above_40c,"Hours at 40 °C or above, per day",-2.42682,-3.63758,-1.21605,0.00757,0.00251,0.00757,7e-05,3,3,9 vs 10,0.20376,0.06814,not supported
+P. microphylla - open,degree_hours_above_40c,"Degree-hours above 40 °C, per day",-30.57315,-43.85521,-17.29109,7e-05,0.00087,0.00087,7e-05,3,3,9 vs 10,0.1903,0.01135,supported
 P. microphylla - open,hours_at_or_above_56c,"Hours at 56 °C or above, per day",-0.26496,-0.52198,-0.00794,0.035,0.04583,0.04583,0.005,2,2,5 vs 6,,0.26129,not supported
 P. microphylla - open,hours_at_or_below_0c,"Hours at 0 °C or below, per day",-0.16964,-0.27722,-0.06207,0.02857,0.01524,0.02857,0.02857,1,1,4 vs 4,,,one night only
+P. microphylla - open,days_reaching_56c_pct,Share of days reaching 56 °C (%),-11.90297,-20.10187,-3.70406,0.02,0.01572,0.02,0.005,2,2,5 vs 6,,0.14,not supported
 A. deltoidea - L. tridentata,tmax_c,Daily high (°C),-1.65332,-3.45849,0.15184,0.06371,0.06802,0.06802,7e-05,3,3,10 vs 9,0.19607,1.0,not supported
 A. deltoidea - L. tridentata,tmin_c,Daily low (°C),0.77892,-0.10047,1.65831,0.04586,0.07486,0.07486,7e-05,3,3,10 vs 9,0.03345,1.0,not supported
 A. deltoidea - L. tridentata,range_c,Daily range (°C),-2.43224,-4.93792,0.07344,0.04707,0.05555,0.05555,7e-05,3,3,10 vs 9,0.08976,1.0,not supported
 A. deltoidea - L. tridentata,tmean_c,Daily mean (°C),-0.22904,-0.82055,0.36247,0.46536,0.41774,0.46536,7e-05,3,2,10 vs 9,0.42447,1.0,not supported
-A. deltoidea - L. tridentata,day_mean_c,Daytime mean (°C),-1.74601,-2.92893,-0.56309,0.00979,0.00713,0.00979,7e-05,3,3,10 vs 9,0.08692,0.24464,not supported
+A. deltoidea - L. tridentata,day_mean_c,Daytime mean (°C),-1.74601,-2.92893,-0.56309,0.00979,0.00713,0.00979,7e-05,3,3,10 vs 9,0.08692,0.25443,not supported
 A. deltoidea - L. tridentata,night_mean_c,Night mean (°C),0.55412,-0.04816,1.15639,0.03793,0.06644,0.06644,7e-05,3,3,10 vs 9,0.03409,1.0,not supported
 A. deltoidea - L. tridentata,hours_at_or_above_40c,"Hours at 40 °C or above, per day",-0.11503,-0.80939,0.57933,1.0,0.71598,1.0,0.00143,2,1,7 vs 6,,1.0,not supported
 A. deltoidea - L. tridentata,degree_hours_above_40c,"Degree-hours above 40 °C, per day",-0.0503,-5.84968,5.74907,1.0,0.9847,1.0,0.00143,2,1,7 vs 6,,1.0,not supported
 A. deltoidea - L. tridentata,hours_at_or_above_56c,"Hours at 56 °C or above, per day",-0.03923,-0.53539,0.45693,0.5,0.54822,0.54822,0.1,1,1,3 vs 2,,,cannot be tested
 A. deltoidea - L. tridentata,hours_at_or_below_0c,"Hours at 0 °C or below, per day",-0.02679,-0.0812,0.02762,0.42857,0.21517,0.42857,0.02857,1,1,4 vs 4,,,one night only
+A. deltoidea - L. tridentata,days_reaching_56c_pct,Share of days reaching 56 °C (%),-1.03755,-13.29723,11.22213,0.6,0.67425,0.67425,0.1,1,1,3 vs 2,,,cannot be tested
 A. deltoidea - O. tesota,tmax_c,Daily high (°C),0.96012,-2.99314,4.91338,0.4,0.44611,0.44611,0.1,1,1,3 vs 3,,,cannot be tested
 A. deltoidea - O. tesota,tmin_c,Daily low (°C),0.92713,-0.62892,2.48317,0.2,0.16872,0.2,0.1,1,1,3 vs 3,,,cannot be tested
 A. deltoidea - O. tesota,range_c,Daily range (°C),0.03299,-4.75803,4.82401,0.9,0.9823,0.9823,0.1,1,1,3 vs 3,,,cannot be tested
@@ -67,16 +73,18 @@ A. deltoidea - O. tesota,night_mean_c,Night mean (°C),0.88772,-0.2018,1.97723,0
 A. deltoidea - O. tesota,hours_at_or_above_40c,"Hours at 40 °C or above, per day",1.29734,-0.88698,3.48167,0.2,0.14188,0.2,0.1,1,1,3 vs 3,,,cannot be tested
 A. deltoidea - O. tesota,degree_hours_above_40c,"Degree-hours above 40 °C, per day",9.54459,-7.6004,26.68957,0.1,0.14299,0.14299,0.1,1,1,3 vs 3,,,cannot be tested
 A. deltoidea - O. tesota,hours_at_or_above_56c,"Hours at 56 °C or above, per day",0.00855,-0.03075,0.04785,0.9,0.46551,0.9,0.1,1,1,3 vs 3,,,cannot be tested
+A. deltoidea - O. tesota,days_reaching_56c_pct,Share of days reaching 56 °C (%),0.8547,-2.95134,4.66074,0.9,0.43941,0.9,0.1,1,1,3 vs 3,,,cannot be tested
 A. deltoidea - P. microphylla,tmax_c,Daily high (°C),-0.93811,-2.61856,0.74235,0.25627,0.23879,0.25627,1e-05,4,2,13 vs 11,0.41837,1.0,not supported
 A. deltoidea - P. microphylla,tmin_c,Daily low (°C),0.49258,-0.25743,1.2426,0.25089,0.17154,0.25089,1e-05,4,3,13 vs 11,0.45461,1.0,not supported
 A. deltoidea - P. microphylla,range_c,Daily range (°C),-1.43069,-3.54161,0.68024,0.17953,0.15929,0.17953,1e-05,4,3,13 vs 11,0.24005,1.0,not supported
 A. deltoidea - P. microphylla,tmean_c,Daily mean (°C),0.53546,-0.2442,1.31512,0.22968,0.15781,0.22968,1e-05,4,2,13 vs 11,0.49755,1.0,not supported
 A. deltoidea - P. microphylla,day_mean_c,Daytime mean (°C),0.58097,-0.79582,1.95776,0.47869,0.37763,0.47869,1e-05,4,2,13 vs 11,0.68758,1.0,not supported
-A. deltoidea - P. microphylla,night_mean_c,Night mean (°C),0.65479,0.06051,1.24908,0.03435,0.0343,0.03435,1e-05,4,3,13 vs 11,0.2177,0.8244,not supported
+A. deltoidea - P. microphylla,night_mean_c,Night mean (°C),0.65479,0.06051,1.24908,0.03435,0.0343,0.03435,1e-05,4,3,13 vs 11,0.2177,0.85875,not supported
 A. deltoidea - P. microphylla,hours_at_or_above_40c,"Hours at 40 °C or above, per day",0.9172,-0.31067,2.14507,0.125,0.12266,0.125,7e-05,3,2,10 vs 9,0.18433,1.0,not supported
 A. deltoidea - P. microphylla,degree_hours_above_40c,"Degree-hours above 40 °C, per day",7.3551,-5.87099,20.58118,0.225,0.22948,0.22948,7e-05,3,2,10 vs 9,0.23737,1.0,not supported
 A. deltoidea - P. microphylla,hours_at_or_above_56c,"Hours at 56 °C or above, per day",0.00341,-0.00981,0.01664,1.0,0.51351,1.0,0.005,2,1,6 vs 5,,1.0,not supported
 A. deltoidea - P. microphylla,hours_at_or_below_0c,"Hours at 0 °C or below, per day",0.0,0.0,0.0,1.0,1.0,1.0,0.02857,1,1,4 vs 4,,,one night only
+A. deltoidea - P. microphylla,days_reaching_56c_pct,Share of days reaching 56 °C (%),0.39174,-0.84718,1.63065,1.0,0.42957,1.0,0.005,2,1,6 vs 5,,1.0,not supported
 L. tridentata - O. tesota,tmax_c,Daily high (°C),1.16407,-29.3455,31.67363,0.8,0.72648,0.8,0.1,1,1,2 vs 3,,,cannot be tested
 L. tridentata - O. tesota,tmin_c,Daily low (°C),-0.129,-17.29812,17.04012,0.9,0.95254,0.95254,0.1,1,1,2 vs 3,,,cannot be tested
 L. tridentata - O. tesota,range_c,Daily range (°C),1.29307,-50.16811,52.75425,0.7,0.81225,0.81225,0.1,1,1,2 vs 3,,,cannot be tested
@@ -86,6 +94,7 @@ L. tridentata - O. tesota,night_mean_c,Night mean (°C),0.12803,-9.74456,10.0006
 L. tridentata - O. tesota,hours_at_or_above_40c,"Hours at 40 °C or above, per day",1.5274,-3.85347,6.90828,0.1,0.21726,0.21726,0.1,1,1,2 vs 3,,,cannot be tested
 L. tridentata - O. tesota,degree_hours_above_40c,"Degree-hours above 40 °C, per day",9.64519,-64.99991,84.2903,0.1,0.35864,0.35864,0.1,1,1,2 vs 3,,,cannot be tested
 L. tridentata - O. tesota,hours_at_or_above_56c,"Hours at 56 °C or above, per day",0.04778,-0.53396,0.62952,0.3,0.48814,0.48814,0.1,1,1,2 vs 3,,,cannot be tested
+L. tridentata - O. tesota,days_reaching_56c_pct,Share of days reaching 56 °C (%),1.89225,-21.09743,24.88192,0.3,0.48762,0.48762,0.1,1,1,2 vs 3,,,cannot be tested
 L. tridentata - P. microphylla,tmax_c,Daily high (°C),0.02637,-2.45956,2.51231,0.9769,0.98165,0.98165,0.00024,3,2,9 vs 8,0.97267,1.0,not supported
 L. tridentata - P. microphylla,tmin_c,Daily low (°C),-0.14894,-1.34273,1.04486,0.76024,0.78773,0.78773,0.00024,3,1,9 vs 8,0.85508,1.0,not supported
 L. tridentata - P. microphylla,range_c,Daily range (°C),0.17531,-3.26554,3.61616,0.85786,0.91219,0.91219,0.00024,3,1,9 vs 8,0.89389,1.0,not supported
@@ -96,6 +105,7 @@ L. tridentata - P. microphylla,hours_at_or_above_40c,"Hours at 40 °C or above, 
 L. tridentata - P. microphylla,degree_hours_above_40c,"Degree-hours above 40 °C, per day",3.45697,-2.51095,9.42489,0.66667,0.21826,0.66667,0.00476,2,1,6 vs 6,,1.0,not supported
 L. tridentata - P. microphylla,hours_at_or_above_56c,"Hours at 56 °C or above, per day",0.04606,-0.53913,0.63124,1.0,0.5,1.0,0.33333,1,1,2 vs 2,,,cannot be tested
 L. tridentata - P. microphylla,hours_at_or_below_0c,"Hours at 0 °C or below, per day",0.02679,-0.02762,0.0812,0.42857,0.21517,0.42857,0.02857,1,1,4 vs 4,,,one night only
+L. tridentata - P. microphylla,days_reaching_56c_pct,Share of days reaching 56 °C (%),1.82102,-21.31727,24.95932,1.0,0.5,1.0,0.33333,1,1,2 vs 2,,,cannot be tested
 O. tesota - P. microphylla,tmax_c,Daily high (°C),-0.54742,-39.32722,38.23237,0.8,0.8911,0.8911,0.1,1,1,3 vs 2,,,cannot be tested
 O. tesota - P. microphylla,tmin_c,Daily low (°C),0.94934,-14.34897,16.24766,0.6,0.65511,0.65511,0.1,1,1,3 vs 2,,,cannot be tested
 O. tesota - P. microphylla,range_c,Daily range (°C),-1.49677,-59.47352,56.47998,0.7,0.80565,0.80565,0.1,1,1,3 vs 2,,,cannot be tested
@@ -105,3 +115,4 @@ O. tesota - P. microphylla,night_mean_c,Night mean (°C),0.57204,-7.75335,8.8974
 O. tesota - P. microphylla,hours_at_or_above_40c,"Hours at 40 °C or above, per day",0.14054,-8.65296,8.93404,0.9,0.89743,0.9,0.1,1,1,3 vs 2,,,cannot be tested
 O. tesota - P. microphylla,degree_hours_above_40c,"Degree-hours above 40 °C, per day",-2.73126,-72.93497,67.47246,0.7,0.71995,0.71995,0.1,1,1,3 vs 2,,,cannot be tested
 O. tesota - P. microphylla,hours_at_or_above_56c,"Hours at 56 °C or above, per day",-0.00172,-0.00914,0.0057,1.0,0.42265,1.0,0.1,1,1,3 vs 2,,,cannot be tested
+O. tesota - P. microphylla,days_reaching_56c_pct,Share of days reaching 56 °C (%),-0.07123,-0.37768,0.23523,1.0,0.42265,1.0,0.1,1,1,3 vs 2,,,cannot be tested

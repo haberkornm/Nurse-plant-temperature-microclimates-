@@ -6,7 +6,7 @@ Microclimate ground temperature data were collected beneath the canopies of *Amb
 
 Across all four plant species, canopy microclimates consistently exhibited lower daily maximum temperatures, higher daily minimum temperatures, and reduced daily temperature ranges compared to open habitats. In the average hourly pattern, ground beneath nurse plants was up to 11.6 °C cooler than open ground in summer and 9.9 °C cooler in winter during the day, and up to 3.7 °C warmer in summer and 1.8 °C warmer in winter during the night and early morning.
 
-**Statistical results.** Each logger counts as one sample, because days from the same logger are not independent, and only days with complete hourly readings are used. Compared with open ground, and averaged over the four locations, ground beneath nurse plants had daily maximum temperatures 7.8 °C lower (95% interval 6.8 to 8.8, p < 0.001), daily minimum temperatures 1.1 °C higher (0.4 to 1.8, p = 0.014), and daily temperature ranges 8.9 °C smaller (7.4 to 10.5, p < 0.001).
+**Statistical results.** Each logger counts as one sample, because days from the same logger are not independent, and only days with complete hourly readings are used. Compared with open ground, and averaged over the four locations, ground beneath nurse plants had daily maximum temperatures 7.8 °C lower (95% interval 6.8 to 8.8, p < 0.001), daily minimum temperatures 1.1 °C higher (0.4 to 1.8, p = 0.018), and daily temperature ranges 8.9 °C smaller (7.4 to 10.5, p < 0.001).
 
 | Species | Daily maximum (°C) | Daily minimum (°C) | Daily range (°C) |
 | :--- | :--- | :--- | :--- |
@@ -43,7 +43,7 @@ These results demonstrate that nurse plants provide substantial protection from 
 
 <div align="center">
   <img src="Stress%20metrics%20and%20weather/figures/extreme_heat_days.png" alt="Share of logged days reaching 56 °C for each logger." width="600"><br>
-  <em>Share of logged days reaching 56 °C, a heat stress limit for desert succulent seedlings. Most were on open ground, but the difference in hours at 56 °C was not statistically significant.</em>
+  <em>Share of logged days reaching 56 °C, a heat stress limit for desert succulent seedlings. Most were on open ground, but the difference narrowly missed statistical significance (adjusted p = 0.0502).</em>
 </div>
 <br>
 
