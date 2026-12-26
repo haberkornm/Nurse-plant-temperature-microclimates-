@@ -39,4 +39,15 @@ These results demonstrate that nurse plants provide substantial protection from 
   <img src="docs/minimum_diff_from_open.png" width="400"><br>
   <em>Nurse plant microclimate daily minimum temperature difference from open habitat, with 95% intervals.</em>
 </div>
+<br>
 
+<div align="center">
+  <img src="Stress%20metrics%20and%20weather/figures/extreme_heat_days.png" alt="Share of logged days reaching 56 °C for each logger." width="600"><br>
+  <em>Share of logged days reaching 56 °C, a heat stress limit for desert succulent seedlings. Most were on open ground, but the difference in hours at 56 °C was not statistically significant.</em>
+</div>
+<br>
+
+<div align="center">
+  <img src="Stress%20metrics%20and%20weather/figures/cooling_and_sunlight.png" alt="Daily cooling under nurse plants against daily sunlight at each location." width="600"><br>
+  <em>Daily cooling under nurse plants against daily sunlight. Sunnier days brought more cooling at the two winter locations. Sunlight is a regional estimate, and the pattern is descriptive only.</em>
+</div>
