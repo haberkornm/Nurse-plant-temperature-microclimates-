@@ -11,7 +11,6 @@ Made on 2026-12-25 by Claude at Matt's request. The original data files were not
 | `daily_weather.csv` | Daily weather for each site and logging period. |
 | `weather_stations.csv` | Stations used, with elevation and rough distance. |
 | `figures/` | The four figures below, made by the last section of the notebook. |
-| `logger_site_data_to_fill.csv` | Site data for each logger. In the public repository, latitude and longitude are one value per site, rounded to two decimals, elevation is in meters, and PDIR is calculated from slope, aspect and latitude (McCune and Keon 2002, MJ/cm²/yr). Plant size is not filled in yet. |
 
 ## Figures
 Sites were logged in different seasons and years, so compare species within a site, not sites with each other.

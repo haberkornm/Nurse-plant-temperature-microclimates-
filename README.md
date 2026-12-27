@@ -2,6 +2,15 @@
 
 Microclimate ground temperature data were collected beneath the canopies of *Ambrosia deltoidea*, *Parkinsonia microphylla*, *Olneya tesota*, *Larrea tridentata*, and in open ground outside the influence of plant canopies at four locations within the Sonoran Desert, using Kestrel Drop 1 temperature loggers. Within each location, all loggers were placed in an area with similar slope and aspect, which were estimated in the field. Data were recorded between January and July over multiple years. Not all plant species were present at every location, resulting in incomplete species coverage across sites.
 
+| Location | Latitude | Longitude | Mean elevation (m) | Elevation range (m) | Slope | Aspect | Widest logger spacing (m) |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Wickenburg | 33.81 | -112.83 | 604 | 602–605 | 1° | 150° | 257 |
+| White Tank Mountains | 33.55 | -112.51 | 425 | 421–427 | 3° | 110° | 134 |
+| Black Canyon | 33.90 | -112.18 | 570 | 563–573 | 5° | 120° | 34 |
+| Cottonwood Creek | 33.90 | -112.34 | 598 | 597–600 | 8° | 330° | 19 |
+
+Latitude and longitude are rounded to two decimal places. Widest logger spacing is the largest distance between any two loggers at a location.
+
 <img src="docs/diff_from_open_combined.png" alt="Nurse plant microclimate temperature difference from open habitat temperature." width="900">
 
 Across all four plant species, canopy microclimates consistently exhibited lower daily maximum temperatures, higher daily minimum temperatures, and reduced daily temperature ranges compared to open habitats. In the average hourly pattern, ground beneath nurse plants was up to 11.6 °C cooler than open ground in summer and 9.9 °C cooler in winter during the day, and up to 3.7 °C warmer in summer and 1.8 °C warmer in winter during the night and early morning.
