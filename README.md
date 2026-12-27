@@ -1,6 +1,6 @@
 # Analysis of Sonoran Desert Nurse Plant Microclimates
 
-Microclimate ground temperature data were collected beneath the canopies of *Ambrosia deltoidea*, *Parkinsonia microphylla*, *Olneya tesota*, *Larrea tridentata*, and in open ground outside the influence of plant canopies at four locations within the Sonoran Desert, using Kestrel Drop 1 temperature loggers. Data were recorded between January and July over multiple years. Not all plant species were present at every location, resulting in incomplete species coverage across sites.
+Microclimate ground temperature data were collected beneath the canopies of *Ambrosia deltoidea*, *Parkinsonia microphylla*, *Olneya tesota*, *Larrea tridentata*, and in open ground outside the influence of plant canopies at four locations within the Sonoran Desert, using Kestrel Drop 1 temperature loggers. Within each location, all loggers were placed in an area with similar slope and aspect, which were estimated in the field. Data were recorded between January and July over multiple years. Not all plant species were present at every location, resulting in incomplete species coverage across sites.
 
 <img src="docs/diff_from_open_combined.png" alt="Nurse plant microclimate temperature difference from open habitat temperature." width="900">
 
