@@ -11,7 +11,7 @@ Made on 2026-12-25 by Claude at Matt's request. The original data files were not
 | `daily_weather.csv` | Daily weather for each site and logging period. |
 | `weather_stations.csv` | Stations used, with elevation and rough distance. |
 | `figures/` | The four figures below, made by the last section of the notebook. |
-| `logger_site_data_to_fill.csv` | Blank table for coordinates, slope, aspect, PDIR and plant size. |
+| `logger_site_data_to_fill.csv` | Site data for each logger. In the public repository, latitude and longitude are one value per site, rounded to two decimals, elevation is in meters, and PDIR is calculated from slope, aspect and latitude (McCune and Keon 2002, MJ/cm²/yr). Plant size is not filled in yet. |
 
 ## Figures
 Sites were logged in different seasons and years, so compare species within a site, not sites with each other.
@@ -53,6 +53,7 @@ Each can be switched in the notebook's settings cell. The original files still h
 ## Weather
 - `station_` and `gauge_` columns are from NOAA GHCN-Daily. Morning rain readings are assigned to the day before, when most of that rain fell.
 - `power_` columns are NASA POWER estimates for large grid cells (roughly 50 km for weather and 100 km for sunlight), by local solar day. They show regional conditions, not conditions at the plants.
-- Sites were placed from their names, and Cottonwood Creek from Matt's description (about 1 mile west of Lake Pleasant). Distances are approximate until logger coordinates are added.
-- Cottonwood Creek uses Deer Valley airport for temperature (32 km) and Anthem for rain (19 km). Closer stations were too high (Humbug Creek, 1,600 m) or had almost no readings for these dates.
-- Stanton (Wickenburg) and Sunset Point (Black Canyon) are at 1,097 m and 902 m, probably higher and cooler than the loggers. Use them for day-to-day changes, not exact air temperature.
+- Updated 2026-12-27 with the recorded logger locations. Earlier versions guessed the site positions, about 20 km off for Wickenburg and Black Canyon. Distances are rounded to 5 km.
+- Black Canyon now uses Deer Valley airport for temperature and Cave Creek 9.8 W for rain. Closer rain gauges had missing days. Its sunlight estimate comes from a different grid cell, and its rank correlation with cooling changed from 0.78 to 0.81.
+- Cottonwood Creek uses Deer Valley airport for temperature and Anthem for rain. Closer rain gauges had almost no readings for these dates.
+- Stanton (Wickenburg) is at 1,097 m, about 500 m above the loggers, so it is probably cooler. Use it for day-to-day changes, not exact air temperature.
